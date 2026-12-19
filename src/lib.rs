@@ -2167,7 +2167,7 @@ impl Names {
     pub fn delimiter<'a>(&'a self, name_options: &'a InheritableNameOptions) -> &'a str {
         self.delimiter
             .as_deref()
-            .or(name_options.name_delimiter.as_deref())
+            .or(name_options.names_delimiter.as_deref())
             .unwrap_or_default()
     }
 
